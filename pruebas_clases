@@ -1,0 +1,8 @@
+public class SumaFija {
+    public static void main(String[] args) {
+        int numero1 = 10; // Primer número
+        int numero2 = 20; // Segundo número
+        int suma = numero1 + numero2; // Suma los números
+        System.out.println("La suma es: " + suma); // Muestra el resultado
+    }
+}
